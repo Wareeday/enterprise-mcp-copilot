@@ -64,4 +64,3 @@ cd backend
 python -m app.mcp_servers.sql_mcp_server
 python -m app.mcp_servers.erp_crm_mcp_server
 ```
-# -enterprise-mcp-copilot
